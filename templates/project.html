@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+<article class="project-detail">
+  <a class="back-link" href="/">← {{ site.back_label }}</a>
+
+  <header class="detail-header">
+    <div class="card-meta">
+      <span class="meta-category">{{ project.category }}</span>
+      <span class="meta-dot">·</span>
+      <time datetime="{{ project.date }}">{{ project.date }}</time>
+    </div>
+    <h1 class="detail-title">{{ project.title }}</h1>
+    {% if project.summary %}
+      <p class="detail-summary">{{ project.summary }}</p>
+    {% endif %}
+
+    {% if project.tags %}
+      <ul class="tag-list detail-tags">
+        {% for tag in project.tags %}
+          <li>{{ tag }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if project.demo_url or project.github_url %}
+      <div class="detail-actions">
+        {% if project.demo_url %}
+          <a class="btn btn-primary" href="{{ project.demo_url }}" target="_blank" rel="noopener noreferrer">
+            {{ site.demo_label }} ↗
+          </a>
+        {% endif %}
+        {% if project.github_url %}
+          <a class="btn btn-secondary" href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer">
+            {{ site.github_label }} ↗
+          </a>
+        {% endif %}
+      </div>
+    {% endif %}
+  </header>
+
+  {% if project.cover %}
+    <figure class="detail-cover">
+      <img src="{{ project.cover }}" alt="{{ project.title }} 封面" />
+    </figure>
+  {% endif %}
+
+  <div class="prose">
+    {{ project.body_html | safe }}
+  </div>
+
+  {% if next_project %}
+    <aside class="next-project">
+      <p class="next-label">下一個作品</p>
+      <a class="next-link" href="/projects/{{ next_project.slug }}">
+        {{ next_project.title }} →
+      </a>
+    </aside>
+  {% endif %}
+</article>
+{% endblock %}

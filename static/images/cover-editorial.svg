@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="紙本感版面系統實驗封面">
+  <rect width="800" height="500" fill="#F1E7E0"/>
+  <circle cx="240" cy="160" r="150" fill="#E8D8CC" opacity="0.8"/>
+  <circle cx="620" cy="360" r="130" fill="#E2E5DC" opacity="0.85"/>
+  <rect x="76" y="76" width="648" height="348" rx="18" fill="none" stroke="#CDBBB0" stroke-width="1.5"/>
+  <!-- Editorial spread -->
+  <g transform="translate(220, 145)">
+    <rect x="0" y="0" width="360" height="220" rx="8" fill="#FCF9F4" stroke="#3D3832" stroke-width="2"/>
+    <line x1="180" y1="0" x2="180" y2="220" stroke="#D5C8BC" stroke-width="1.5"/>
+    <text x="32" y="88" font-family="Georgia, serif" font-size="56" fill="#A96F53">Aa</text>
+    <line x1="32" y1="122" x2="146" y2="122" stroke="#3D3832" stroke-width="2"/>
+    <line x1="32" y1="142" x2="132" y2="142" stroke="#857B70" stroke-width="1.5"/>
+    <line x1="32" y1="160" x2="140" y2="160" stroke="#857B70" stroke-width="1.5"/>
+    <rect x="212" y="34" width="116" height="90" rx="4" fill="#D8E0D6"/>
+    <line x1="212" y1="148" x2="328" y2="148" stroke="#3D3832" stroke-width="2"/>
+    <line x1="212" y1="168" x2="306" y2="168" stroke="#857B70" stroke-width="1.5"/>
+    <line x1="212" y1="186" x2="288" y2="186" stroke="#857B70" stroke-width="1.5"/>
+  </g>
+  <text x="110" y="132" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#7C6457">03 / DESIGN</text>
+  <text x="110" y="392" font-family="Georgia, serif" font-size="20" fill="#8C7466">Editorial Grid Study</text>
+</svg>

@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">{{ site.eyebrow }}</p>
+  <h1 class="hero-title">{{ site.headline | replace('\n', '<br />') | safe }}</h1>
+  <p class="hero-intro">{{ site.intro }}</p>
+</section>
+
+<section class="portfolio-section" aria-label="作品列表">
+  <div class="filter-bar" role="tablist" aria-label="作品分類篩選">
+    <button
+      class="filter-btn is-active"
+      type="button"
+      data-filter="all"
+      aria-pressed="true"
+    >
+      {{ site.filter_all }}
+    </button>
+    {% for category in categories %}
+      <button
+        class="filter-btn"
+        type="button"
+        data-filter="{{ category }}"
+        aria-pressed="false"
+      >
+        {{ category }}
+      </button>
+    {% endfor %}
+  </div>
+
+  <div class="project-grid" id="projectGrid">
+    {% for project in projects %}
+      <article class="project-card" data-category="{{ project.category }}">
+        <a class="card-link" href="/projects/{{ project.slug }}">
+          <div class="card-cover">
+            {% if project.cover %}
+              <img src="{{ project.cover }}" alt="{{ project.title }} 封面" loading="lazy" />
+            {% else %}
+              <div class="card-cover-placeholder">{{ project.title }}</div>
+            {% endif %}
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="meta-category">{{ project.category }}</span>
+              <span class="meta-dot">·</span>
+              <time datetime="{{ project.date }}">{{ project.date }}</time>
+            </div>
+            <h2 class="card-title">{{ project.title }}</h2>
+            <p class="card-summary">{{ project.summary }}</p>
+            {% if project.tags %}
+              <ul class="tag-list">
+                {% for tag in project.tags %}
+                  <li>{{ tag }}</li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </div>
+        </a>
+      </article>
+    {% endfor %}
+  </div>
+
+  <p class="empty-state" id="emptyState" hidden>{{ site.empty_message }}</p>
+</section>
+{% endblock %}

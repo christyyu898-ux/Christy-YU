@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="慢活咖啡地圖封面">
+  <rect width="800" height="500" fill="#EFE8DC"/>
+  <circle cx="620" cy="140" r="170" fill="#E2D6C3" opacity="0.75"/>
+  <circle cx="190" cy="400" r="140" fill="#D8E0D6" opacity="0.8"/>
+  <rect x="76" y="76" width="648" height="348" rx="18" fill="none" stroke="#C7B9A5" stroke-width="1.5"/>
+  <!-- Minimalist coffee cup -->
+  <g transform="translate(300, 175)">
+    <path d="M20 70 H175 V135 C175 182 140 212 97 212 C54 212 20 182 20 135 Z" fill="#F8F4ED" stroke="#3D3832" stroke-width="2.5"/>
+    <path d="M175 90 H198 C218 90 228 104 228 122 C228 140 216 154 196 154 H173" fill="none" stroke="#3D3832" stroke-width="2.5"/>
+    <ellipse cx="97" cy="70" rx="77.5" ry="12" fill="#B68A66" stroke="#3D3832" stroke-width="2.5"/>
+    <path d="M68 42 C60 26 76 18 70 0" fill="none" stroke="#7A8471" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M98 46 C90 28 108 18 100 0" fill="none" stroke="#7A8471" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M128 42 C120 26 136 18 130 0" fill="none" stroke="#7A8471" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="-10" y1="224" x2="210" y2="224" stroke="#3D3832" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="110" y="132" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#6E655B">01 / WEB</text>
+  <text x="110" y="392" font-family="Georgia, serif" font-size="20" fill="#857B70">Slow Coffee Map</text>
+</svg>
